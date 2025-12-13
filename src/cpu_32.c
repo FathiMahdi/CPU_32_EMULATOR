@@ -1,4 +1,5 @@
 #include "cpu_32.h"
+#include "cpu_gui.h"
 #include <stdio.h>
 #include <string.h>
 
@@ -19,6 +20,8 @@ mem_t mem = {0};
 
 void CPURun(char *program_path)
 {
+	StartGUI();
+	
 	printf("cpu is running \r\n");
 	
 	printf("MOV R1 21\n");
